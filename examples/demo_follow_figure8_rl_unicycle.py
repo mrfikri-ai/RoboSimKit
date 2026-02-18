@@ -112,12 +112,12 @@ N_ACTIONS = ACTIONS.shape[0]
 def train_q_learning(
     *,
     seed=0,
-    episodes=5000,
-    gamma=0.99,
-    alpha=0.1,
+    episodes=15000,
+    gamma=0.95,
+    alpha=0.15,
     eps_start=1.0,
-    eps_end=0.05,
-    eps_decay_episodes=4000,
+    eps_end=0.01,
+    eps_decay_episodes=12000,
 ):
     rng = np.random.default_rng(int(seed))
     disc = Discretizer()
