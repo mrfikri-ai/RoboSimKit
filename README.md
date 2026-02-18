@@ -11,6 +11,7 @@ RoboSimKit/
 │   ├── demo_go_to_goal.py
 │   ├── demo_follow_figure8.py
 │   ├── demo_dwa_unicycle.py
+│   ├── demo_omni_waypoint_loop.py
 │   └── demo_template.py
 ├── controllers/       # Control laws
 │   ├── __init__.py
@@ -86,6 +87,15 @@ At the end, the script plots:
 
 - the control inputs vs time (`u_hist`)
 - the state trajectory vs time (`state_hist`) together with the constant goal (`goal_hist`)
+
+
+## Example: Omniwheel waypoint loop (A → B → C → A)
+
+This demo shows an omnidirectional robot performing sequential go-to-goal tracking through waypoints A, B, C, and returning to A.
+
+```bash
+python examples/demo_omni_waypoint_loop.py
+```
 
 ## Configuration
 
