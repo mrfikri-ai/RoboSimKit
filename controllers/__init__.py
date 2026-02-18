@@ -8,6 +8,11 @@ from .trajectory_generator import (
     figure8_twist,
     track_reference_step,
 )
+from .lqr_tracking import (
+    figure8_unicycle_reference_control,
+    unicycle_lqr_tracking_step,
+    unicycle_tracking_error_ref_frame,
+)
 from .obstacle_detection import DetectObstacle
 
 __all__ = [
@@ -22,5 +27,8 @@ __all__ = [
     "figure8_goal",
     "figure8_twist",
     "track_reference_step",
+    "figure8_unicycle_reference_control",
+    "unicycle_lqr_tracking_step",
+    "unicycle_tracking_error_ref_frame",
     "DetectObstacle",
 ]
